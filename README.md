@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong>SiYeoul Lee<sup>1</sup> · SeongKyu Park<sup>1</sup> · MinKyung Seo<sup>1</sup> · EonSeung Seong<sup>1</sup> · DongEon Lee<sup>1</sup> · Doyun Kim<sup>1</sup> · Sehoon Kim<sup>1</sup> · DoYeon Kim<sup>1</sup> · MinJu Jin<sup>1</sup> · Hyeyun Lee<sup>2</sup> · GyuBin Kim<sup>1</sup> · MinWoo Kim<sup>3,4</sup></strong>
+  <strong>SiYeoul Lee<sup>1</sup> · SeongKyu Park<sup>1</sup> · MinKyung Seo<sup>1</sup> · EonSeung Seong<sup>1</sup> · DongEon Lee<sup>1</sup> · Doyun Kim<sup>1</sup> · Sehoon Kim<sup>1</sup> · DoYeon Kim<sup>1</sup> · MinJu Jin<sup>1</sup> · Hyeyun Lee<sup>2</sup> · GyuBin Kim<sup>1</sup> · MinWoo Kim<sup>3,4,*</sup></strong>
 </p>
 
 <p align="center">
@@ -19,6 +19,8 @@
   <sup>3</sup> School of Biomedical Convergence Engineering, College of Information and Biomedical Engineering, Pusan National University, Yangsan, Korea<br>
   <sup>4</sup> Center for Artificial Intelligence Research, Pusan National University, Busan, Korea
 </p>
+
+<p align="center">* Corresponding author</p>
 
 This repository provides the network architecture implementation of **wBCAM**, proposed in our MICCAI 2026 paper.
 
