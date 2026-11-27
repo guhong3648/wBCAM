@@ -1,6 +1,8 @@
-<h1 align="center">
-  wBCAM: Windowed Bi-directional Cross-Attention with Mamba for Enhanced 3D Vascular Reconstruction in Free-Hand Photoacoustic and Ultrasound Imaging
-</h1>
+<h1 align="center">wBCAM</h1>
+
+<p align="center">
+  <strong>Windowed Bi-directional Cross-Attention with Mamba for Enhanced 3D Vascular Reconstruction in Free-Hand Photoacoustic and Ultrasound Imaging</strong>
+</p>
 
 <p align="center">
   <a href="https://doi.org/10.1007/978-3-032-38179-8_61"><img src="https://img.shields.io/badge/Paper-MICCAI%202026-97BC43?style=flat-square" alt="Paper: MICCAI 2026"></a>
