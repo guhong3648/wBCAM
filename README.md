@@ -14,13 +14,11 @@
 </p>
 
 <p align="center">
-  <sup>1</sup> Department of Information Convergence Engineering, College of Information and Biomedical Convergence Engineering, Pusan National University, Yangsan, Korea<br>
-  <sup>2</sup> Department of Radiology, Pusan National University, Yangsan, Korea<br>
-  <sup>3</sup> School of Biomedical Convergence Engineering, College of Information and Biomedical Engineering, Pusan National University, Yangsan, Korea<br>
-  <sup>4</sup> Center for Artificial Intelligence Research, Pusan National University, Busan, Korea
+  <sup>1</sup> Department of Information Convergence Engineering, Pusan National University, South Korea<br>
+  <sup>2</sup> Department of Radiology, Pusan National University, South Korea<br>
+  <sup>3</sup> School of Biomedical Convergence Engineering, Pusan National University, South Korea<br>
+  <sup>4</sup> Center for Artificial Intelligence Research, Pusan National University, South Korea
 </p>
-
-<p align="center">* Corresponding author</p>
 
 This repository provides the network architecture implementation of **wBCAM**, proposed in our MICCAI 2026 paper.
 
