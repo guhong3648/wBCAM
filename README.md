@@ -20,9 +20,17 @@
   <sup>4</sup> Center for Artificial Intelligence Research, Pusan National University, South Korea
 </p>
 
+<div align="justify">
+
 This repository provides the network architecture implementation of **wBCAM**, proposed in our MICCAI 2026 paper.
 
+</div>
+
+<div align="justify">
+
 Included files:
+
+</div>
 
 ```text
 wBCAM/
@@ -32,7 +40,12 @@ wBCAM/
 ```
 
 ## Model
+
+<div align="justify">
+
 The implementation includes:
+
+</div>
 
 - paired frame encoder
 - windowed local tokens
@@ -42,21 +55,38 @@ The implementation includes:
 - relative, absolute, and final motion prediction heads
 
 ## Input and output
+
+<div align="justify">
+
 Input tensor shape:
+
+</div>
 
 ```text
 B x S x C x H x W
 ```
 
+<div align="justify">
+
 For grayscale ultrasound or photoacoustic images, `C=1`.
 
+</div>
+
+<div align="justify">
+
 Forward output:
+
+</div>
 
 ```python
 y_rel, y_abs, y_fin, tokens_G_steps = model(x)
 ```
 
+<div align="justify">
+
 Output shapes:
+
+</div>
 
 ```text
 y_rel          : B x (S - 1) x 6
@@ -78,7 +108,11 @@ with torch.inference_mode(): res = model(x)
 
 ## Dependencies
 
+<div align="justify">
+
 Main dependencies:
+
+</div>
 
 ```text
 torch
@@ -93,4 +127,9 @@ docker pull guhong3648/guhong:cu128
 
 
 ## Citation
+
+<div align="justify">
+
 The BibTeX entry will be added after the MICCAI 2026 proceedings are available.
+
+</div>
