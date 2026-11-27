@@ -1,8 +1,24 @@
-# wBCAM
+<h1 align="center">
+  wBCAM: Windowed Bi-directional Cross-Attention with Mamba for Enhanced 3D Vascular Reconstruction in Free-Hand Photoacoustic and Ultrasound Imaging
+</h1>
 
-This repository provides the network architecture implementation of **wBCAM**, proposed in our MICCAI 2026 paper:
+<p align="center">
+  <a href="https://doi.org/10.1007/978-3-032-38179-8_61"><img src="https://img.shields.io/badge/Paper-MICCAI%202026-97BC43?style=flat-square" alt="Paper: MICCAI 2026"></a>
+  <a href="https://citation-needed.springer.com/v2/references/10.1007/978-3-032-38179-8_61?flavour=citation&amp;format=bibtex"><img src="https://img.shields.io/badge/Citation-BibTeX-307BB5?style=flat-square" alt="Citation: BibTeX"></a>
+</p>
 
-**wBCAM: Windowed Bi-directional Cross-Attention with Mamba for Enhanced 3D Vascular Reconstruction in Free-Hand Photoacoustic and Ultrasound Imaging**
+<p align="center">
+  <strong>SiYeoul Lee<sup>1</sup> · SeongKyu Park<sup>1</sup> · MinKyung Seo<sup>1</sup> · EonSeung Seong<sup>1</sup> · DongEon Lee<sup>1</sup> · Doyun Kim<sup>1</sup> · Sehoon Kim<sup>1</sup> · DoYeon Kim<sup>1</sup> · MinJu Jin<sup>1</sup> · Hyeyun Lee<sup>2</sup> · GyuBin Kim<sup>1</sup> · MinWoo Kim<sup>3,4</sup></strong>
+</p>
+
+<p align="center">
+  <sup>1</sup> Department of Information Convergence Engineering, College of Information and Biomedical Convergence Engineering, Pusan National University, Yangsan, Korea<br>
+  <sup>2</sup> Department of Radiology, Pusan National University, Yangsan, Korea<br>
+  <sup>3</sup> School of Biomedical Convergence Engineering, College of Information and Biomedical Engineering, Pusan National University, Yangsan, Korea<br>
+  <sup>4</sup> Center for Artificial Intelligence Research, Pusan National University, Busan, Korea
+</p>
+
+This repository provides the network architecture implementation of **wBCAM**, proposed in our MICCAI 2026 paper.
 
 Included files:
 
